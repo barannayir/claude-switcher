@@ -1,0 +1,10 @@
+# API anahtarları — asla commit'lenmez
+.env
+
+# Claude Code yerel yapılandırması ve belgesi
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
